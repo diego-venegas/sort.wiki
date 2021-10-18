@@ -2,6 +2,8 @@
 La presente librería creada en Python contiene 4 algoritmos de ordenamiento de listas unidimensionales, de los tipos: quicksort, mergesort, bubblesort e insertionsort. 
 
 ### Quicksort
+El método Quick Sort es actualmente el más eficiente y veloz de los método de ordenación interna.
+Quicksort es un algoritmo basado en la técnica de divide y vencerás, que permite, en promedio, ordenar n elementos en un tiempo proporcional a n log n.
 
 ### Mergesort
 
