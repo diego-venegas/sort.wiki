@@ -8,7 +8,8 @@ El algoritmo funciona eligiendo un elemento del conjunto de elementos a ordenar,
 
 ### Mergesort
 El Merge Sort o ordenamiento por mezcla, es un ordenamiento con una complejidad computacional logarítmica **O(n*logn)**, que permite ordenar un listado de elementos de manera muy rápida. Una de las características con las que cuenta el Merge Sort, es que es un ordenamiento estable, siendo estos ordenamientos aquellos que una vez que se ha terminado de ordenar el listado, todos los elementos iguales quedan en el mismo orden en que originalmente estaban en la lista no ordenada. Funciona de la siguiente forma:
-* Si la longitud de la lista es 0 o 1, entonces ya está ordenada. En otro caso:
+* Si la longitud de la lista es 0 o 1, entonces ya está ordenada. 
+En otro caso:
 * Dividir la lista desordenada en dos sublistas de aproximadamente la mitad del tamaño.
 * Ordenar cada sublista recursivamente aplicando el ordenamiento por mezcla.
 * Mezclar las dos sublistas en una sola lista ordenada.
