@@ -11,7 +11,6 @@ El Merge Sort o ordenamiento por mezcla, es un ordenamiento con una complejidad 
 * Si la longitud de la lista es 0 o 1, entonces ya está ordenada. 
 
 En otro caso:
-
 * Dividir la lista desordenada en dos sublistas de aproximadamente la mitad del tamaño.
 * Ordenar cada sublista recursivamente aplicando el ordenamiento por mezcla.
 * Mezclar las dos sublistas en una sola lista ordenada.
